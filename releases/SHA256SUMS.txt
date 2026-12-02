@@ -119,3 +119,11 @@ ebbfec89b7bbf5302c54fad3dec71589c9c146cb005ff4f4806ff29d20e3327e  PineHook-0.0.2
 # Embedded:
 ec5321c14d08fbf7cde801da518487537ac6b512c8669d6aa429efe17f5df0e1  MQL5/Experts/PineHook.ex5
 65ebf355248cd3876ee646ed2aeb41a0cea18deeaeb389ae1a359754c33d127b  MQL5/Libraries/PineHook.dll
+
+# ---------------------------------------------------------------
+# 2026-12-02 · Bundle v0.0.21 (EA v0.0.21, DLL v0.0.6)
+# ---------------------------------------------------------------
+d48fea6437373c634bfcde5fe3b32f6df3594212e59ad4dc0ec961d7071e08c0  PineHook-0.0.21.zip
+# Embedded:
+18074a303d4d9a596681b36c454179b60a207eaa825250c3d82055d0cd779941  MQL5/Experts/PineHook.ex5
+65ebf355248cd3876ee646ed2aeb41a0cea18deeaeb389ae1a359754c33d127b  MQL5/Libraries/PineHook.dll
