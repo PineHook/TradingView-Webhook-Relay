@@ -1,3 +1,3 @@
 # Overwritten on every release. Shows only the currently-served bundle.
 # Format: <64-hex-sha256>  <filename>
-d48fea6437373c634bfcde5fe3b32f6df3594212e59ad4dc0ec961d7071e08c0  PineHook-0.0.21.zip
+4be8be7c2730d36f40333f7b89beb45d116d196aef8cf0457cb482853fdc3bb8  PineHook-0.0.22.zip
